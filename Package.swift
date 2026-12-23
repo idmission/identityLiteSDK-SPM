@@ -46,12 +46,12 @@ let package = Package(
         ),
 
         // --- Binary Targets (Lite) ---
-        .binaryTarget(name: "IDentityLiteSDK", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/IDentityLiteSDK.zip", checksum: "529227d48653ea1a5f839f1611f979b49566814819de9b5b59d8a6473ba933d2"),
-        .binaryTarget(name: "IDCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/IDCaptureLite.zip", checksum: "80928d5361de9b9195395ce737a82a0547269dfdb6844a76f9fd49bc0ea812a6"),
-        .binaryTarget(name: "SelfieCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/SelfieCaptureLite.zip", checksum: "8d924381b720ec4c75b1e3e8e6dcb91a24c35095d236464a8b4d6b20a8a61eba"),
-        .binaryTarget(name: "IDentityLiteModels", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/IDentityLiteModels.zip", checksum: "58786c417d2629da6c79c7a478538cc3798831f3785aa43a569923d37b43244a"),
-        .binaryTarget(name: "SignatureCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/SignatureCaptureLite.zip", checksum: "0461f8f9267bf0081a14764f1a061c93626be48cf3845c17321e0ef59ac35ef2"),
-        .binaryTarget(name: "VoiceCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/VoiceCaptureLite.zip", checksum: "aca9b759d29467a5904137a7cdf18e5442f3f72c50c2d7d1780da4f74440fb22"),
-        .binaryTarget(name: "FingerPrintCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.19.2.5/FingerPrintCaptureLite.zip", checksum: "031a56b154291811e1842dc227fea17b58bc20afb94eae6f8016edd16ba9a6da")
+        .binaryTarget(name: "IDentityLiteSDK", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/IDentityLiteSDK.zip", checksum: "cc87f3707b1bfd0a534a7528e2116835809d62fd8e155eb7cef6077584bb9330"),
+        .binaryTarget(name: "IDCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/IDCaptureLite.zip", checksum: "93a1c13593e160dced0c7a6b424edd8c6dd23fb36a60069535e9274c125ac3b3"),
+        .binaryTarget(name: "SelfieCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/SelfieCaptureLite.zip", checksum: "f5ab1413a9b9a200d4ad3d6a5e0ccc007c41cbda4f910693dfd55c0652849c28"),
+        .binaryTarget(name: "IDentityLiteModels", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/IDentityLiteModels.zip", checksum: "a2e9be7ec5910b1b3bbff94067503ef07e9f53e3babf960062b3dd19e94daaef"),
+        .binaryTarget(name: "SignatureCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/SignatureCaptureLite.zip", checksum: "97410e8d2de1f974df8c9680448a36c27bf4bcf7618bd7b9edb64891e15aa997"),
+        .binaryTarget(name: "VoiceCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/VoiceCaptureLite.zip", checksum: "787a34b92fa96706bef707fe4dcd1f052fa68c25693cef9e1f1e6176498aff9c"),
+        .binaryTarget(name: "FingerPrintCaptureLite", url: "https://github.com/idmission/ios-sdk-releases/releases/download/lite-11.1.25.2.1/FingerPrintCaptureLite.zip", checksum: "a4509a23c36ed00ac98e34b04a57b1d2ffe5d84cf4d7a7a01833412ed4b3a9c9")
     ]
 )
